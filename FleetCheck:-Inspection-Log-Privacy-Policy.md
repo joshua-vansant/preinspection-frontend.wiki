@@ -122,6 +122,14 @@ We do not use permissions to collect personal information for advertising purpos
 unless You explicitly opt-in, and we only access the data necessary to provide the Service.
 You can manage and revoke permissions in Your device settings at any time.
 
+Advertising ID
+**************
+Our app uses the Google Advertising ID (ADID) to collect anonymous device information
+for analytics and measurement purposes. This allows us to understand usage trends and improve
+the app.
+
+You can reset your advertising ID or opt out of personalized ads in your device settings.
+
 Use of Your Personal Data  
 ~~~~~~~~~~~~~~~~~~~~~~~~~
 
