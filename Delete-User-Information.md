@@ -1,6 +1,6 @@
-# Delete Account – FleetCheck: Inspection Log
+# Delete Account – DriveCheck: Inspection Log
 
-Users can delete their account directly from within FleetCheck.
+Users can delete their account directly from within DriveCheck.
 
 To delete your account:
 1. Open the app and log in.
